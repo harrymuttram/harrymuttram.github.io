@@ -3,293 +3,397 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Harry G. Muttram — Political Science</title>
+<title>Harry G. Muttram, political scientist</title>
+<meta name="description" content="Harry G. Muttram studies police reform and how police behavior shapes what civilians believe about government.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <style>
-
-  :root{--body:'Newsreader',Georgia,serif;--mono:'IBM Plex Mono',monospace;
-  --paper:#fffffe;--ink:#111;--muted:#5f5f5f;--rule:#dcdcdc;--surface:#fafafa;}
-  [data-theme=dark]{--paper:#121212;--ink:#e9e9e9;--muted:#9a9a9a;--rule:#2e2e2e;--surface:#1a1a1a;}
+  :root{
+    --paper:#ffffff; --ink:#000000; --soft:#4a4a4a; --rule:#000000; --hair:#cfcfcf;
+    --pen:#1a3fd0; --marker:#ffe94a; --red:#c2281d;
+    --sans:'Archivo','Helvetica Neue',Arial,sans-serif;
+    --serif:'Times New Roman',Times,serif;
+  }
   *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-  html{font-size:17px;scroll-behavior:smooth}
-  body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.62}
-  .masthead{max-width:700px;margin:0 auto;padding:4.5rem 2rem 0;text-align:center}
-  .portrait{width:220px;height:275px;object-fit:cover;object-position:center top;border:1px solid var(--rule);display:block;margin:0 auto 1.35rem}
-  .masthead h1{font-family:var(--body);font-size:2.1rem;font-weight:500;letter-spacing:-0.01em}
-  .masthead .sub{font-family:var(--mono);font-size:0.72rem;color:var(--muted);margin-top:0.6rem;letter-spacing:0.02em}
-  .masthead .abstract{margin-top:1.6rem;text-align:left;font-size:0.98rem;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:1.1rem 0}
-  .masthead .abstract .lbl{font-family:var(--mono);font-size:0.62rem;text-transform:uppercase;letter-spacing:0.16em;color:var(--muted);display:block;margin-bottom:0.4rem}
-  .masthead .abstract a{color:var(--ink)}
-  .topnav{max-width:700px;margin:0 auto;padding:1rem 2rem 0;display:flex;flex-wrap:wrap;gap:0 1.1rem;justify-content:center}
-  .topnav a{font-family:var(--mono);font-size:0.68rem;color:var(--muted);text-decoration:none;border-bottom:1px solid transparent}
-  .topnav a:hover{color:var(--ink);border-bottom-color:var(--ink)}
-  .topnav a.active{color:var(--ink);border-bottom-color:var(--ink)}
-  body.filtered main section{display:none;padding-top:2.25rem}
-  body.filtered main section.shown{display:block}
-  .content{max-width:700px;margin:0 auto;padding:0 2rem 6rem}
-  section{padding-top:3rem;scroll-margin-top:1rem}
-  h2{font-family:var(--mono);font-size:0.66rem;text-transform:uppercase;letter-spacing:0.18em;color:var(--muted);border-bottom:1px solid var(--ink);padding-bottom:0.4rem;margin-bottom:1.1rem}
-  .row{display:grid;grid-template-columns:56px 1fr;gap:1.1rem;padding:0.85rem 0;border-bottom:1px solid var(--rule)}
-  .row:last-child{border-bottom:none}
-  .stamp{font-family:var(--mono);font-size:0.68rem;color:var(--muted);padding-top:0.2rem}
-  .title{font-size:1rem;font-weight:500;line-height:1.4}
-  .title a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
-  .title a:hover{border-bottom-color:var(--ink)}
-  .meta{font-family:var(--mono);font-size:0.68rem;color:var(--muted);margin-top:0.3rem;line-height:1.55}
-  .meta .me{color:var(--ink)}
-  .tldr{font-size:0.9rem;margin-top:0.45rem;max-width:60ch;color:var(--ink)}
-  .tldr::before{content:'TL;DR';font-family:var(--mono);font-size:0.58rem;letter-spacing:0.14em;color:var(--muted);margin-right:0.55rem}
-  .card{padding:0.85rem 0;border-bottom:1px solid var(--rule)}
-  .where{font-family:var(--mono);font-size:0.64rem;color:var(--muted);letter-spacing:0.04em}
-  .what{font-size:1rem;font-weight:500;margin-top:0.15rem}
-  .detail{font-size:0.9rem;color:var(--muted);margin-top:0.2rem}
-  .launch{display:inline-block;font-family:var(--mono);font-size:0.66rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--paper);background:var(--ink);padding:0.5em 1em;text-decoration:none;margin-top:0.7rem}
-  .cv-embed{width:100%;height:820px;border:1px solid var(--rule);margin-top:1rem;display:block;background:var(--surface)}
-  .cv-fallback{padding:2rem;color:var(--muted);font-size:0.9rem}
-  #theme-toggle{font-family:var(--mono);font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;background:none;border:1px solid var(--rule);color:var(--muted);padding:0.3rem 0.6rem;cursor:pointer;margin-top:1rem}
-  #theme-toggle:hover{color:var(--ink);border-color:var(--ink)}
-  a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-  @media(max-width:640px){.portrait{width:176px;height:220px}.row{grid-template-columns:44px 1fr;gap:0.8rem}.cv-embed{height:480px}.masthead{padding-top:2.5rem}}
-  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  @media print{.topnav,#theme-toggle,.cv-embed{display:none}body.filtered main section{display:block!important}}
+  html{font-size:18px;scroll-behavior:smooth}
+  body{font-family:var(--serif);background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--pen);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.16em}
+  a:hover{background:var(--marker);color:#000;text-decoration-color:#000}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--pen);outline-offset:3px}
+  ul,ol{list-style:none}
 
+  .page{max-width:1120px;margin:0 auto;padding:0 2rem 6rem}
+
+  /* Name */
+  .name{font-family:var(--sans);font-stretch:62%;font-weight:800;line-height:0.86;letter-spacing:-0.01em;
+    font-size:clamp(3.4rem,13.2vw,10.2rem);padding:2.2rem 0 1.4rem;border-bottom:6px solid var(--rule)}
+
+  .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 3.5rem;align-items:start}
+
+  /* Side column */
+  .side{position:sticky;top:0;padding-top:1.6rem;font-family:var(--sans);font-size:0.83rem;line-height:1.45}
+  .portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;display:block;background:var(--hair)}
+  .side .who{margin-top:0.9rem}
+  .side .who strong{font-weight:700}
+  .side nav{margin-top:1.3rem;border-top:2px solid var(--rule)}
+  .side nav a{display:flex;justify-content:space-between;align-items:baseline;padding:0.42rem 0;border-bottom:1px solid var(--hair);
+    color:var(--ink);text-decoration:none;font-weight:500}
+  .side nav a span{color:var(--soft);font-weight:400;font-variant-numeric:tabular-nums}
+  .side nav a:hover{background:var(--marker);color:#000}
+  .side nav a:hover span{color:#000}
+  .side nav a.here{font-weight:800}
+  .side nav a.here::before{content:'';width:0.55em;height:0.55em;background:var(--red);border-radius:50%;margin-right:0.5em;flex:none;align-self:center}
+  .side nav a.here{justify-content:flex-start}
+  .side nav a.here span{margin-left:auto}
+
+  /* Main column */
+  .main{padding-top:1.6rem;max-width:700px}
+  .lede{font-size:1.42rem;line-height:1.36}
+  .about{margin-top:1rem}
+  .facts{margin-top:1.6rem;border-top:2px solid var(--rule);font-family:var(--sans);font-size:0.86rem;line-height:1.45}
+  .facts div{display:grid;grid-template-columns:8.2rem 1fr;gap:1rem;padding:0.55rem 0;border-bottom:1px solid var(--hair)}
+  .facts dt{color:var(--soft)}
+  .facts dd strong{font-weight:700}
+
+  .block{padding-top:3.6rem;scroll-margin-top:0.5rem}
+  .block h2{font-family:var(--sans);font-stretch:68%;font-weight:800;font-size:2.5rem;line-height:1;
+    padding-bottom:0.55rem;border-bottom:2px solid var(--rule)}
+
+  .entry{display:grid;grid-template-columns:6.6rem minmax(0,1fr);gap:1rem;padding:1.05rem 0;border-bottom:1px solid var(--hair)}
+  .when{font-family:var(--sans);font-size:0.83rem;font-weight:700;font-variant-numeric:tabular-nums;padding-top:0.18rem;line-height:1.3}
+  .when small{display:block;font-size:0.74rem;font-weight:600;color:var(--red)}
+  .entry h3{font-family:var(--sans);font-size:1.02rem;font-weight:700;line-height:1.3}
+  .entry h3 a{color:var(--ink)}
+  .entry h3 a:hover{color:#000}
+  .by{font-size:0.9rem;color:var(--soft);margin-top:0.3rem;line-height:1.45}
+  .by i{font-style:italic}
+  .me{color:#000;background:linear-gradient(transparent 14%,var(--marker) 14%,var(--marker) 90%,transparent 90%);padding:0 0.18em;margin:0 -0.06em}
+  .sum{font-size:0.95rem;margin-top:0.5rem;line-height:1.5}
+  #published .sum::before,#review .sum::before,#progress .sum::before{content:'TL;DR';font-family:var(--sans);font-weight:800;font-size:0.78em;margin-right:0.55em}
+
+  .compact .entry{padding:0.7rem 0}
+  .compact h3{font-weight:600}
+
+  .cv-links{margin-top:1.1rem;font-family:var(--sans);font-weight:700}
+  .cv-embed{width:100%;height:860px;border:1px solid var(--hair);margin-top:1rem;display:block;background:var(--paper)}
+  .cv-fallback{padding:1.5rem;font-size:0.95rem}
+
+  footer{margin-top:4rem;padding-top:0.8rem;border-top:6px solid var(--rule);font-family:var(--sans);font-size:0.8rem;color:var(--soft)}
+
+  @media(max-width:820px){
+    html{font-size:17px}
+    .page{padding:0 1.15rem 4rem}
+    .name{padding-top:1.4rem;border-bottom-width:5px}
+    .layout{display:block}
+    .side{position:static;display:grid;grid-template-columns:108px 1fr;gap:0 1rem}
+    .side .who{margin-top:0}
+    .side nav{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 1.1rem;border-top:2px solid var(--rule);border-bottom:1px solid var(--hair);margin-top:1.1rem;padding:0.35rem 0}
+    .side nav a{border:0;padding:0.3rem 0}
+    .side nav a span,.side nav a.here::before{display:none}
+      .lede{font-size:1.22rem}
+    .block h2{font-size:2.1rem}
+    .entry{grid-template-columns:1fr;gap:0.15rem}
+    .when small{display:inline;margin-left:0.5em}
+    .facts div{grid-template-columns:1fr;gap:0}
+    .cv-embed{height:500px}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media print{
+    .side nav,.cv-embed{display:none}
+    .side{position:static}
+    a{color:#000}
+  }
 </style>
 </head>
 <body>
-<header class="masthead">
-  <img src="photo.jpg" alt="Harry G. Muttram" class="portrait">
-  <h1>Harry G. Muttram</h1>
-  <div class="sub">Ph.D. Candidate, Political Science · University of California, Riverside<br><span id="email-slot"></span></div>
-  <div class="abstract">
-    <span class="lbl">About</span>
-    I study the political economy of police reform and how police behavior shapes what civilians believe about government. My work draws on body-worn camera footage-as-data, administrative records, and surveys. I am the <a href="https://dornsife.usc.edu/everydayrespect/" target="_blank">Everyday Respect</a> Predoctoral Fellow at USC's Security and Political Economy Lab and a Haynes Lindley Doctoral Dissertation Fellow. I am passionate about building and teaching quantitative methods for applied social science.
+<div class="page">
+
+  <h1 class="name">Harry G. Muttram</h1>
+
+  <div class="layout">
+
+    <aside class="side">
+      <img src="photo.jpg" alt="Portrait of Harry G. Muttram" class="portrait">
+      <div class="who">
+        <strong>Political scientist</strong><br>
+        Research Fellow, USC SPEC Lab<br>
+        Ph.D. candidate, UC Riverside<br>
+        <span id="email-slot"></span>
+      </div>
+      <nav aria-label="Sections">
+        <a href="#published">Published <span>6</span></a>
+        <a href="#review">Under review <span>2</span></a>
+        <a href="#progress">In progress <span>5</span></a>
+        <a href="#talks">Talks</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#awards">Awards</a>
+        <a href="#cv">CV</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+
+      <p class="lede">I study the political economy of police reform and how police behavior shapes what civilians believe about government.</p>
+      <p class="about">My work draws on body-worn camera footage-as-data, administrative records, and surveys. I am a Research Fellow on the <a href="https://dornsife.usc.edu/everydayrespect/" target="_blank" rel="noopener">Everyday Respect</a> project at USC's Security and Political Economy Lab and a Haynes Lindley Doctoral Dissertation Fellow. In August 2027 I join Lewis &amp; Clark College as an Assistant Professor of Data Science. I am passionate about building and teaching quantitative methods for applied social science.</p>
+
+      <dl class="facts">
+        <div><dt>From August 2027</dt><dd><strong>Lewis &amp; Clark College</strong><br>Incoming Assistant Professor of Data Science</dd></div>
+        <div><dt>2026 to 2027</dt><dd><strong>University of Southern California</strong><br>Research Fellow, Security and Political Economy (SPEC) Lab</dd></div>
+        <div><dt>2022 to 2027</dt><dd><strong>University of California, Riverside</strong><br>Ph.D., Political Science (expected end of AY 2026–27); M.A., Political Science<br>Dissertation: “Three Essays on Police Reform in American Law Enforcement Agencies”<br>Committee: Benjamin Bishin and Nicholas Weller (co-chairs), Jennifer Merolla, David Fortunato</dd></div>
+        <div><dt>2017 to 2021</dt><dd><strong>California State Polytechnic University, Pomona</strong><br>B.A., Political Science; minor, Philosophy</dd></div>
+      </dl>
+
+      <section class="block" id="published">
+        <h2>Published</h2>
+        <ol>
+          <li class="entry">
+            <div class="when">2027 <small>Accepted</small></div>
+            <div>
+              <h3>Does procedural justice training improve officer communication? Re-evaluating the Oakland Police Department's body-worn camera footage</h3>
+              <p class="by"><span class="me">Harry G. Muttram</span>. <i>PNAS Nexus</i>.</p>
+              <p class="sum">I reevaluate body-worn camera evidence on the effects of the Oakland Police Department's procedural justice training on officer communication. Officers trained earlier were already more procedurally just pre-training and made more stops post-training; the reported treatment effect reflects these baseline differences in communication rather than the training itself.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2027 <small>Accepted</small></div>
+            <div>
+              <h3>Community-informed AI models for police accountability</h3>
+              <p class="by">Benjamin A.T. Graham, et al., including <span class="me">Harry G. Muttram</span>. <i>Humanities and Social Sciences Communications</i>.</p>
+              <p class="sum">We argue that AI models used to evaluate government accountability should incorporate diverse perspectives rather than a single ground truth. We document our approach to community-informed model training, in which annotators are recruited from the populations whose judgments the model is meant to represent.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2026</div>
+            <div>
+              <h3><a href="https://journals.sagepub.com/doi/10.1177/10659129261466246" target="_blank" rel="noopener">Police as policymakers: how experiences with policy implementation shape policy representation</a></h3>
+              <p class="by">Michael Sierra-Arévalo, et al., including <span class="me">Harry G. Muttram</span>. <i>Political Research Quarterly</i>.</p>
+              <p class="sum">We survey Los Angeles residents' views on policing to study policy as implemented by street-level bureaucrats: we find experiences and preferences are similar and statistically indistinguishable across racial groups, but general assessments of police are not. Thirty interviews suggest that shared preferences rest on different reasoning, and that the same police actions are read differently by race.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2026</div>
+            <div>
+              <h3><a href="https://aclanthology.org/2026.acl-long.1564.pdf" target="_blank" rel="noopener">The subjectivity of respect in police traffic stops: modeling community perspectives in body-worn camera footage</a></h3>
+              <p class="by">Preni Golazizian, et al., including <span class="me">Harry G. Muttram</span>. <i>Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics</i> (Volume 1: Long Papers), pp. 33939–33961.</p>
+              <p class="sum">Using respect ratings and written rationales of LAPD traffic stops from police-affiliated, justice-system-impacted, and non-affiliated Los Angeles residents, we train a model that conditions on annotator background. This model produces rationales closer to each group's own reasoning than other models.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2025</div>
+            <div>
+              <h3><a href="https://doi.org/10.1017/S1049096525101467" target="_blank" rel="noopener">American immigration attitudes and NIMBYism: do immigration preferences vary by spatial scale?</a></h3>
+              <p class="by">Jieun Lee and <span class="me">Harry G. Muttram</span> (co-lead). <i>PS: Political Science &amp; Politics</i>, 1–9.</p>
+              <p class="sum">We conduct a conjoint experiment on a representative sample of U.S. adults to assess how much NIMBYism shapes immigration preferences. We find a small NIMBY effect, dwarfed by the attributes of the immigrant.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2024</div>
+            <div>
+              <h3><a href="https://www.degruyterbrill.com/document/doi/10.1515/for-2023-2026/html" target="_blank" rel="noopener">When are identities politically consequential? Identifying conditions of descriptive, substantive, and allied group identity</a></h3>
+              <p class="by">Benjamin G. Bishin and <span class="me">Harry G. Muttram</span>. <i>The Forum</i> 21: 339–357.</p>
+              <p class="sum">We draw on decades of psychological research to specify the conditions under which identity should shape political behavior. We show that ignoring those conditions can produce mistaken conclusions about how identity groups vote in presidential elections.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block" id="review">
+        <h2>Under review</h2>
+        <ol>
+          <li class="entry">
+            <div class="when">R&amp;R</div>
+            <div>
+              <h3>Political control and policing: when do police comply with police reform?</h3>
+              <p class="by"><span class="me">Harry G. Muttram</span> (lead), José J. Alcocer, Lauren Brown, Benjamin A.T. Graham, Michael Sierra-Arévalo, and Nicholas Weller. Revise and resubmit at <i>Journal of Policy Analysis and Management</i>.</p>
+              <p class="sum">We build and test a model of when officers comply with police reform, using a 2022 LAPD effort to reduce pretextual stops. Body-worn camera recordings show officers adopted the policy's verbal requirements and pretextual stops fell sharply, but interviews and stop data suggest that because sanctions never materialized, officers reverted to pre-policy behavior.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">Submitted</div>
+            <div>
+              <h3>Family in blue: the effects of familial exposure to employment by the punitive hand of the government</h3>
+              <p class="by"><span class="me">Harry G. Muttram</span> (lead), Benjamin Newman, Tyler Reny, and Marcel Roman. Under review at <i>Political Behavior</i>.</p>
+              <p class="sum">We build on work assessing the liberalizing effects of carceral contact by testing whether police family members exert the opposite, conservatizing effect. Familial contact generates pro-police orientations and “law and order” views across racial lines, but race bounds these effects: among non-Whites, it neither conservatizes race-related views nor erodes support for police reform.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block" id="progress">
+        <h2>In progress</h2>
+        <ol>
+          <li class="entry">
+            <div class="when">Draft</div>
+            <div>
+              <h3>A note on the statistical evaluation of group-level differences in institutional research</h3>
+              <p class="by"><span class="me">Harry G. Muttram</span></p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">Dissertation</div>
+            <div>
+              <h3>Working with majority peers stifles the behavioral benefits of police diversification</h3>
+              <p class="by"><span class="me">Harry G. Muttram</span></p>
+              <p class="sum">I test academic objections to the efficacy of police diversification for reducing aggressive policing. Comparing the same officer across analogous working conditions in Los Angeles, I show that Black and female officers are significantly more likely to search and less likely to arrest when working with majority-group peers.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">Draft</div>
+            <div>
+              <h3>Does race predict civilian escalation in police encounters?</h3>
+              <p class="by"><span class="me">Harry G. Muttram</span>, with Benjamin A.T. Graham, Michael Sierra-Arévalo, and Nicholas Weller</p>
+              <p class="sum">We test an implication of a formal model of police bias, that White civilians should escalate more, using a novel measure of civilian escalation drawn from body-worn camera footage. We find no evidence that they do.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">Draft</div>
+            <div>
+              <h3>Police subject Black and Hispanic drivers to more intensive traffic stops that are perceived as less legitimate</h3>
+              <p class="by"><span class="me">Harry G. Muttram</span>, with Benjamin A.T. Graham, Michael Sierra-Arévalo, and Nicholas Weller</p>
+              <p class="sum">We use body-worn camera annotations to build a latent measure of stop intensity, capturing the cumulative intrusiveness of officer actions during a stop. We show that this measure varies by driver race and predicts legitimacy as assessed by independent annotators.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">Draft</div>
+            <div>
+              <h3>Americans reward electoral candidates for facing political violence but punish them for shielding themselves from it</h3>
+              <p class="by"><span class="me">Harry G. Muttram</span>, with Wataru Onishi and Diego Esparza</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block compact" id="talks">
+        <h2>Talks</h2>
+        <ol>
+          <li class="entry">
+            <div class="when">2026</div>
+            <div>
+              <h3>Working with majority peers stifles the behavioral benefits of police diversification: evidence from Los Angeles</h3>
+              <p class="by">APSA, Boston, MA, September 2026. ASC, Chicago, IL, November 2026.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2026</div>
+            <div>
+              <h3>Officer staffing configurations limit the benefits of police diversity: evidence from the LAPD</h3>
+              <p class="by">Interdisciplinary Policing Research Workshop, San Marcos, TX, February 2026.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2025</div>
+            <div>
+              <h3>Street-level bureaucrats and political control: do Los Angeles police change their behavior in response to policy changes?</h3>
+              <p class="by">APSA, Vancouver, September 2025. ICPSR Blalock Lecture Series, Ann Arbor, MI, July 2025. MPSA, Chicago, IL, April 2025.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2025</div>
+            <div>
+              <h3>American immigration attitudes and NIMBYism: do immigration preferences vary by spatial scale?</h3>
+              <p class="by">Southern California Political Behavior Conference, Riverside, CA, January 2025.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2024</div>
+            <div>
+              <h3>Groups vs. identities: does use of psychological versus ascriptive measures of race and ethnicity lead to mistaken conclusions in the study of American politics?</h3>
+              <p class="by">MPSA, Chicago, IL, April 2024.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block" id="teaching">
+        <h2>Teaching</h2>
+        <ol>
+          <li class="entry">
+            <div class="when">Summer 2026</div>
+            <div>
+              <h3>Associate instructor, UC Riverside</h3>
+              <p class="sum">Criminal Justice.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2023 to present</div>
+            <div>
+              <h3>Teaching assistant, UC Riverside</h3>
+              <p class="sum">Undergraduate: Criminal Justice, Judicial Politics, American Politics, American Institutions through Film, Congressional Elections. Graduate: the quantitative methods sequence.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">Summers 2025, 2026</div>
+            <div>
+              <h3>Teaching assistant, ICPSR Summer Program, University of Michigan</h3>
+              <p class="sum">Graduate: Evaluating Model Robustness (formerly Advanced Regression Analysis), Rational Choice Theories of Politics and Society, Introductory Mathematics for Social Science.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2024 to present</div>
+            <div>
+              <h3>Graduate methods consultant, UC Graduate Division</h3>
+              <p class="sum">One-on-one consultations on research design, statistical and causal inference, and programming in R and Qualtrics. Workshops: Introduction to Linear Regression; Generalized Linear Modeling; Experimental Research in Social Sciences and Public Policy; Observational Causal Inference for Social Science and Public Policy; Introduction to R; Typesetting in LaTeX.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">Summer 2022</div>
+            <div>
+              <h3>Teaching assistant, Cal Poly Pomona</h3>
+              <p class="sum">Criminal Justice.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="when">2021 to 2022</div>
+            <div>
+              <h3>Educator, Prison Education Project</h3>
+              <p class="sum">Co-taught Introduction to Philosophy and Introduction to Sociology to incarcerated youth at Riverside and Indio Juvenile Halls.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block compact" id="awards">
+        <h2>Awards</h2>
+        <ol>
+          <li class="entry"><div class="when">2026–27</div><div><h3>Everyday Respect Predoctoral Fellowship, USC SPEC Lab</h3></div></li>
+          <li class="entry"><div class="when">2026–27</div><div><h3>Haynes Lindley Doctoral Dissertation Fellowship</h3></div></li>
+          <li class="entry"><div class="when">Fall 2026</div><div><h3>Presley Center of Crime &amp; Justice Studies Graduate Student Fellowship</h3></div></li>
+          <li class="entry"><div class="when">2024–25</div><div><h3>UC Graduate Division Outstanding Teaching Assistant Award</h3></div></li>
+          <li class="entry"><div class="when">Summer 2024</div><div><h3>Empirical Implications of Theoretical Models (EITM) ICPSR Scholarship</h3></div></li>
+          <li class="entry"><div class="when">2023–24</div><div><h3>UC Riverside Chancellor's Distinguished Fellowship</h3></div></li>
+        </ol>
+      </section>
+
+      <section class="block" id="cv">
+        <h2>Curriculum vitae</h2>
+        <p class="cv-links"><a href="cv.pdf" target="_blank">Download the CV (PDF)</a></p>
+        <object data="cv.pdf" type="application/pdf" class="cv-embed" aria-label="Curriculum vitae">
+          <p class="cv-fallback">Your browser can't show the PDF here. <a href="cv.pdf">Download it instead.</a></p>
+        </object>
+      </section>
+
+      <footer>Harry G. Muttram. Last updated December 2026.</footer>
+
+    </main>
   </div>
-  <button id="theme-toggle">Dark</button>
-</header>
-<nav class="topnav">
-    <a href="#published">Published</a>
-    <a href="#review">Under review</a>
-    <a href="#progress">In progress</a>
-    <a href="#teaching">Teaching</a>
-    <a href="#software">Software</a>
-    <a href="#awards">Awards</a>
-    <a href="#cv">CV</a>
-</nav>
-<main class="content">
-
-  <section id="published">
-    <h2>Published</h2>
-    <article class="row">
-      <div class="stamp">Forth.</div>
-      <div class="body">
-        <h3 class="title">No evidence that procedural justice training changed officer communication in Oakland</h3>
-        <p class="meta"><span class="me">Muttram, Harry G.</span> · PNAS Nexus, forthcoming</p>
-        <p class="tldr">I reevaluate body-worn camera evidence on the effects of the Oakland Police Department's procedural justice training on officer communication. Officers trained earlier were already more procedurally just pre-training and made more stops post-training; the reported treatment effect reflects these baseline differences in communication rather than the training itself.</p>
-      </div>
-    </article>
-    <article class="row">
-      <div class="stamp">2026</div>
-      <div class="body">
-        <h3 class="title"><a href="https://journals.sagepub.com/doi/10.1177/10659129261466246" target="_blank">Police as policymakers: how experiences with policy implementation shape policy representation</a></h3>
-        <p class="meta">Sierra-Arévalo, Michael, et al. (incl. <span class="me">Harry G. Muttram</span>) · Political Research Quarterly</p>
-        <p class="tldr">We survey Los Angeles residents' views on policing to study policy as implemented by street-level bureaucrats: we find experiences and preferences are similar and statistically indistinguishable across racial groups, but general assessments of police are not. Thirty interviews suggest that shared preferences rest on different reasoning, and that the same police actions are read differently by race.</p>
-      </div>
-    </article>
-    <article class="row">
-      <div class="stamp">2026</div>
-      <div class="body">
-        <h3 class="title"><a href="https://aclanthology.org/2026.acl-long.1564.pdf" target="_blank">The subjectivity of respect in police traffic stops: modeling community perspectives in body-worn camera footage</a></h3>
-        <p class="meta">Golazizian, Preni, et al. (incl. <span class="me">Harry G. Muttram</span>) · Proceedings of ACL 64, pp. 33939–33961</p>
-        <p class="tldr">Using respect ratings and written rationales of LAPD traffic stops from police-affiliated, justice-system-impacted, and non-affiliated Los Angeles residents, we train a model that conditions on annotator background. This model produces rationales closer to each group's own reasoning than other models.</p>
-      </div>
-    </article>
-    <article class="row">
-      <div class="stamp">2025</div>
-      <div class="body">
-        <h3 class="title"><a href="https://doi.org/10.1017/S1049096525101467" target="_blank">American immigration attitudes and NIMBYism: do immigration preferences vary by spatial scale?</a></h3>
-        <p class="meta">Lee, Jieun, and <span class="me">Harry G. Muttram</span> (co-lead author) · PS: Political Science &amp; Politics, 1–9</p>
-        <p class="tldr">We conduct a conjoint experiment on a representative sample of U.S. adults to assess how much NIMBYism shapes immigration preferences. We find a small NIMBY effect, dwarfed by the attributes of the immigrant.</p>
-      </div>
-    </article>
-    <article class="row">
-      <div class="stamp">2024</div>
-      <div class="body">
-        <h3 class="title"><a href="https://www.degruyterbrill.com/document/doi/10.1515/for-2023-2026/html" target="_blank">When are identities politically consequential? Identifying conditions of descriptive, substantive, and allied group identity</a></h3>
-        <p class="meta">Bishin, Benjamin G., and <span class="me">Harry G. Muttram</span> · The Forum 21: 339–357</p>
-        <p class="tldr">We draw on decades of psychological research to specify the conditions under which identity should shape political behavior. We show that ignoring those conditions can produce mistaken conclusions about how identity groups vote in presidential elections.</p>
-      </div>
-    </article>
-  </section>
-
-  <section id="review">
-    <h2>Under review</h2>
-    <article class="row">
-      <div class="stamp">R&amp;R</div>
-      <div class="body">
-        <h3 class="title">Political control and policing: when do police comply with police reform?</h3>
-        <p class="meta"><span class="me">Muttram, Harry G.</span> (lead author), José J. Alcocer, Lauren Brown, Benjamin A.T. Graham, Michael Sierra-Arévalo, and Nicholas Weller · Journal of Policy Analysis and Management</p>
-        <p class="tldr">We build and test a model of when officers comply with police reform, using a 2022 LAPD effort to reduce pretextual stops. Body-worn camera recordings show officers adopted the policy's verbal requirements and pretextual stops fell sharply, but interviews and stop data suggest that because sanctions never materialized, officers reverted to pre-policy behavior.</p>
-      </div>
-    </article>
-    <article class="row">
-      <div class="stamp">R&amp;R</div>
-      <div class="body">
-        <h3 class="title">Community-informed AI models for police accountability</h3>
-        <p class="meta">Graham, Benjamin A.T., et al. (incl. <span class="me">Harry G. Muttram</span>) · Nature Humanities and Social Sciences Communications</p>
-        <p class="tldr">We argue that AI models used to evaluate government accountability should incorporate diverse perspectives rather than a single ground truth. We document our approach to community-informed model training, in which annotators are recruited from the populations whose judgments the model is meant to represent.</p>
-      </div>
-    </article>
-    <article class="row">
-      <div class="stamp">Sub.</div>
-      <div class="body">
-        <h3 class="title">Family in blue: the effects of familial exposure to employment by the punitive hand of the government</h3>
-        <p class="meta"><span class="me">Muttram, Harry G.</span> (lead author), Benjamin Newman, Tyler Reny, and Marcel Roman · Political Behavior</p>
-        <p class="tldr">We build on work assessing the liberalizing effects of carceral contact by testing whether police family members exert the opposite, conservatizing effect. Familial contact generates pro-police orientations and "law and order" views across racial lines, but race bounds these effects: among non-Whites, it neither conservatizes race-related views nor erodes support for police reform.</p>
-      </div>
-    </article>
-  </section>
-
-  <section id="progress">
-    <h2>In progress</h2>
-    <article class="row">
-      <div class="stamp">Diss.</div>
-      <div class="body">
-        <h3 class="title">Working with majority peers stifles the behavioral benefits of police diversification: evidence from Los Angeles</h3>
-        <p class="meta"><span class="me">Muttram, Harry G.</span></p>
-        <p class="tldr">I test academic objections to the efficacy of police diversification for reducing aggressive policing. Comparing the same officer across analogous working conditions, I show that Black and female officers are significantly more likely to search and less likely to arrest when working with majority-group peers.</p>
-      </div>
-    </article>
-    <article class="row">
-      <div class="stamp">WP</div>
-      <div class="body">
-        <h3 class="title">Police subject Black and Hispanic drivers to more intensive traffic stops that are perceived as less legitimate</h3>
-        <p class="meta"><span class="me">Muttram, Harry G.</span>, with Benjamin A.T. Graham, Michael Sierra-Arévalo, and Nicholas Weller</p>
-        <p class="tldr">We use body-worn camera annotations to build a latent measure of stop intensity, capturing the cumulative intrusiveness of officer actions during a stop. We show that this measure varies by driver race and predicts legitimacy as assessed by independent annotators.</p>
-      </div>
-    </article>
-    <article class="row">
-      <div class="stamp">WP</div>
-      <div class="body">
-        <h3 class="title">Does race predict civilian escalation? Testing a mechanism underlying bias in officer-involved shootings</h3>
-        <p class="meta"><span class="me">Muttram, Harry G.</span>, with Benjamin A.T. Graham, Michael Sierra-Arévalo, and Nicholas Weller</p>
-        <p class="tldr">We test an implication of a formal model of police bias, that White civilians should escalate more, using a novel measure of civilian escalation drawn from body-worn camera footage. We find no evidence that they do.</p>
-      </div>
-    </article>
-    <article class="row">
-      <div class="stamp">WP</div>
-      <div class="body">
-        <h3 class="title">Simulating Confounders for Sensitivity Analysis in Generalized Linear and Additive Models</h3>
-        <p class="meta"><span class="me">Muttram, Harry G.</span>, with David Armstrong</p>
-        <p class="tldr">Existing tools for gauging how much an omitted variable would change a result work only for linear models. We propose a simulation procedure that extends this reasoning to nonlinear models by inserting a confounder of known strength; an accompanying R package is in development.</p>
-      </div>
-    </article>
-  </section>
-
-  <section id="teaching">
-    <h2>Teaching</h2>
-    <div class="card">
-      <div class="where">UC Riverside · Summer 2026</div>
-      <div class="what">Associate instructor</div>
-      <div class="detail">Criminal Justice</div>
-    </div>
-    <div class="card">
-      <div class="where">UC Riverside · 2023–present</div>
-      <div class="what">Teaching assistant</div>
-      <div class="detail">Criminal Justice, Judicial Politics, American Politics, American Institutions through Film, Congressional Elections, and the graduate quantitative methods sequence.</div>
-    </div>
-    <div class="card">
-      <div class="where">ICPSR Summer Program, U. Michigan · 2025 &amp; 2026</div>
-      <div class="what">Teaching assistant</div>
-      <div class="detail">Evaluating Model Robustness (formerly Advanced Regression Analysis), Rational Choice Theories of Politics and Society, Introductory Mathematics for Social Science.</div>
-    </div>
-    <div class="card">
-      <div class="where">UC Graduate Division · 2024–2026</div>
-      <div class="what">Quantitative methods consultant</div>
-      <div class="detail">One-on-one consultations on research design, statistical and causal inference, and programming in R and Qualtrics. Workshops on linear regression, generalized linear models, experimental research, observational causal inference, R, and LaTeX.</div>
-    </div>
-    <div class="card">
-      <div class="where">Cal Poly Pomona · Summer 2022</div>
-      <div class="what">Teaching assistant</div>
-      <div class="detail">Criminal Justice</div>
-    </div>
-    <div class="card">
-      <div class="where">Prison Education Project · 2021–2022</div>
-      <div class="what">Educator</div>
-      <div class="detail">Co-taught Introduction to Philosophy and Introduction to Sociology to incarcerated youth at Riverside and Indio Juvenile Halls.</div>
-    </div>
-  </section>
-
-  <section id="software">
-    <h2>Software</h2>
-    <div class="card">
-      <div class="where">Shiny app · R</div>
-      <div class="what">Should we trust your policy evaluation?</div>
-      <div class="detail">This is a simulation tool I built for building intuition about the efficacy of causal inference estimators. The idea is that you can set the true policy effect in a hypothetical impact evaluation, add complications like confounding or autocorrelation, and see how pre-post, two-way fixed effects, and regression discontinuity in time methods perform across a bunch of simulated datasets. Feel free to try it out or share with your students.</div>
-      <a href="https://07r352-harry-muttram.shinyapps.io/estimator-comparison/" target="_blank" class="launch">Launch tool</a>
-    </div>
-    <div class="card">
-      <div class="where">R package · in development</div>
-      <div class="what">pcaSens</div>
-      <div class="detail">This is an R package to conduct sensitivity analysis for both linear and nonlinear models. It's a work in progress. It will be public soon(ish).</div>
-    </div>
-  </section>
-
-  <section id="awards">
-    <h2>Awards</h2>
-    <article class="row"><div class="stamp">2026</div><div class="body"><h3 class="title">Everyday Respect Predoctoral Fellowship, USC SPEC Lab</h3></div></article>
-    <article class="row"><div class="stamp">2026</div><div class="body"><h3 class="title">Haynes Lindley Doctoral Dissertation Fellowship</h3></div></article>
-    <article class="row"><div class="stamp">2026</div><div class="body"><h3 class="title">Presley Center for Crime &amp; Justice Studies Graduate Student Fellowship</h3></div></article>
-    <article class="row"><div class="stamp">2025</div><div class="body"><h3 class="title">UC Graduate Division Outstanding Teaching Assistant Award</h3></div></article>
-    <article class="row"><div class="stamp">2024</div><div class="body"><h3 class="title">EITM (Empirical Implications of Theoretical Models) ICPSR Scholarship</h3></div></article>
-    <article class="row"><div class="stamp">2023</div><div class="body"><h3 class="title">UC Riverside Chancellor's Distinguished Fellowship</h3></div></article>
-  </section>
-
-  <section id="cv">
-    <h2>Curriculum vitae</h2>
-    <a href="cv.pdf" target="_blank" class="launch">Download PDF</a>
-    <object data="cv.pdf" type="application/pdf" class="cv-embed">
-      <div class="cv-fallback">Error.</div>
-    </object>
-  </section>
-
-</main>
+</div>
 <script>
 (function(){
   var addr='hmutt001'+'@'+'ucr.edu';
   var el=document.getElementById('email-slot');
   if(el){var a=document.createElement('a');a.href='mailto:'+addr;a.textContent=addr;el.appendChild(a);}
-  var t=document.getElementById('theme-toggle');
-  if(t){var r=document.documentElement;t.addEventListener('click',function(){
-    var d=r.getAttribute('data-theme')==='dark';
-    r.setAttribute('data-theme',d?'light':'dark');
-    t.textContent=d?'Dark':'Light';});}
 
-  var sections=Array.prototype.slice.call(document.querySelectorAll('main section'));
-  var links=Array.prototype.slice.call(document.querySelectorAll('.topnav a'));
-  var ids=sections.map(function(s){return s.id;});
-  document.body.classList.add('filtered');
-
-  function show(id){
-    sections.forEach(function(sec){sec.classList.toggle('shown', sec.id===id);});
-    links.forEach(function(a){a.classList.toggle('active', a.getAttribute('href')==='#'+id);});
+  var links=Array.prototype.slice.call(document.querySelectorAll('.side nav a'));
+  var sections=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function mark(){
+    var y=window.scrollY+window.innerHeight*0.3, cur=-1;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=y) cur=i; });
+    links.forEach(function(a,i){ a.classList.toggle('here',i===cur); });
   }
-
-  function resolve(h){ return ids.indexOf(h)>-1 ? h : 'published'; }
-
-  links.forEach(function(a){
-    a.addEventListener('click',function(e){
-      e.preventDefault();
-      var id=a.getAttribute('href').slice(1);
-      show(id);
-      history.replaceState(null,'','#'+id);
-      window.scrollTo(0,0);
-    });
-  });
-
-  show(resolve(window.location.hash.slice(1)));
-  window.addEventListener('hashchange',function(){ show(resolve(window.location.hash.slice(1))); });
+  window.addEventListener('scroll',mark,{passive:true});
+  window.addEventListener('resize',mark);
+  mark();
 })();
 </script>
 </body>
